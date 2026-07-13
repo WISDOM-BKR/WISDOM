@@ -27,15 +27,12 @@
     }
     .g-item.tall { aspect-ratio: 3/4; }
     .g-item.wide { grid-column: span 2; aspect-ratio: 16/9; }
-    .g-placeholder {
-      width: 100%; height: 100%;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 10px;
-      transition: transform 0.4s ease;
+    .g-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
-    .g-item:hover .g-placeholder { transform: scale(1.05); }
-    .g-emoji { font-size: 3.5rem; }
-    .g-label { color: rgba(255,255,255,0.7); font-size: 0.8rem; letter-spacing: 0.08em; }
     .g-overlay {
       position: absolute; inset: 0;
       background: rgba(26,60,110,0.75);
@@ -43,6 +40,7 @@
       align-items: center; justify-content: center; gap: 8px;
       opacity: 0; transition: var(--transition);
     }
+    .g-item:hover .g-overlay { opacity: 1; }
     .g-item:hover .g-overlay { opacity: 1; }
     .g-overlay span { color: white; font-size: 1.8rem; }
     .g-overlay p { color: white; font-size: 0.85rem; font-weight: 600; padding: 0 16px; text-align: center; }
@@ -143,7 +141,7 @@
     <div class="topbar-inner">
       <div class="topbar-left">
         <a href="tel:8184873311">📞 8184873311</a>
-        <a href="mailto:info@wisdomhighschool.in">✉️ info@wisdomhighschool.in</a>
+        <a href="mailto:✉️wisdomhighschool66@gmail.com">✉️ ✉️wisdomhighschool66@gmail.com</a>
       </div>
       <div class="topbar-right">
         <a href="portal/parent.html">👨‍👩‍👧 Parent Portal</a>
@@ -162,11 +160,21 @@
          <div class="logo-icon">
     <img src="assets/icons/logo.jpg" alt="School Logo">
 </div>
-        <div class="logo-text">
-          <div class="school-name">Wisdom High School</div>
-          <div class="school-location">Brahmanakotkur, Nandikotkur (M), Nandyal Dist.</div>
-          <div class="school-tagline">Recognised by Govt. of AP | Baby Class to 10th Class</div>
-        </div>
+         <div class="logo-text">
+    <div class="school-name"><b>WISDOM EM HIGH SCHOOL</b></div>
+
+    <div class="school-highlight" style="font-size:0.62rem;letter-spacing:0.04em;color:#6c0505;font-weight:600;">
+        AI Integrated | IIT Foundation | Future Skills Campus
+    </div>
+
+    <div class="school-location" style="font-size: 0.62rem;letter-spacing:0.04em;color:#6c0505;font-weight:600;;">
+        Brahmanakotkur (V),Nandikotkur(M),Nandyal Dist.
+    </div>
+
+    <div class="school-tagline" style="font-size: 0.62rem;letter-spacing:0.04em;color:#114401;font-weight:600;;">
+        Recognised by Govt. of AP | Baby Class to 10th Class
+    </div>
+</div>
       </a>
       <nav class="main-nav">
         <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
@@ -235,7 +243,7 @@
   </div>
 </div>
 
-<!-- Photo Gallery -->
+<!-- Photo GalleryPhoto Gallery -->
 <section class="section-pad">
   <div class="container">
     <div class="text-center" data-aos="fade-up">
@@ -261,192 +269,123 @@
 
       <!-- Cultural Events -->
       <div class="g-item wide" data-cat="cultural" data-title="Annual Cultural Program 2025" data-lbemoji="🎭" data-lbbg="linear-gradient(135deg,#8e44ad,#9b59b6)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#8e44ad,#9b59b6);">
-          <div class="g-emoji">🎭</div>
-          <div class="g-label">Annual Cultural Program 2025</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/cultural.jpg" alt="Annual Cultural Program 2025">
         <div class="g-overlay"><span>🔍</span><p>Annual Cultural Program 2025</p></div>
       </div>
 
       <div class="g-item" data-cat="cultural" data-title="Dance Performance — Classical" data-lbemoji="💃" data-lbbg="linear-gradient(135deg,#c0392b,#e74c3c)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#c0392b,#e74c3c);">
-          <div class="g-emoji">💃</div>
-          <div class="g-label">Dance Performance</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/event1.jpg" alt="Dance Performance — Classical">
         <div class="g-overlay"><span>🔍</span><p>Classical Dance Performance</p></div>
       </div>
 
       <div class="g-item" data-cat="cultural" data-title="Drama & Skit — Republic Day" data-lbemoji="🎪" data-lbbg="linear-gradient(135deg,#16a085,#1abc9c)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#16a085,#1abc9c);">
-          <div class="g-emoji">🎪</div>
-          <div class="g-label">Drama & Skit</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/event1.jpg" alt="Drama & Skit — Republic Day">
         <div class="g-overlay"><span>🔍</span><p>Republic Day Drama & Skit</p></div>
       </div>
 
       <div class="g-item tall" data-cat="cultural" data-title="Music Program — Carnatic" data-lbemoji="🎵" data-lbbg="linear-gradient(135deg,#e67e22,#f39c12)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#e67e22,#f39c12);">
-          <div class="g-emoji">🎵</div>
-          <div class="g-label">Music Program</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/event1.jpg" alt="Music Program — Carnatic">
         <div class="g-overlay"><span>🔍</span><p>Carnatic Music Program</p></div>
       </div>
 
       <!-- Sports -->
       <div class="g-item" data-cat="sports" data-title="Sports Day 2025 — March Past" data-lbemoji="🏃" data-lbbg="linear-gradient(135deg,#27ae60,#2ecc71)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#27ae60,#2ecc71);">
-          <div class="g-emoji">🏃</div>
-          <div class="g-label">Sports Day March Past</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/sports1.jpg" alt="Sports Day 2025 — March Past">
         <div class="g-overlay"><span>🔍</span><p>Sports Day 2025 — March Past</p></div>
       </div>
 
       <div class="g-item wide" data-cat="sports" data-title="Cricket Tournament — District Champions" data-lbemoji="🏏" data-lbbg="linear-gradient(135deg,#1A3C6E,#2557A7)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#1A3C6E,#2557A7);">
-          <div class="g-emoji">🏏</div>
-          <div class="g-label">Cricket Tournament — District Champions</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/sports1.jpg" alt="Cricket Tournament — District Champions">
         <div class="g-overlay"><span>🔍</span><p>Cricket Tournament — District Champions</p></div>
       </div>
 
       <div class="g-item" data-cat="sports" data-title="Football Match — Zonal Level" data-lbemoji="⚽" data-lbbg="linear-gradient(135deg,#2c3e50,#3d5a7a)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#2c3e50,#3d5a7a);">
-          <div class="g-emoji">⚽</div>
-          <div class="g-label">Football Match</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/sports1.jpg" alt="Football Match — Zonal Level">
         <div class="g-overlay"><span>🔍</span><p>Football Match — Zonal Level</p></div>
       </div>
 
       <div class="g-item" data-cat="sports" data-title="Kabaddi Competition" data-lbemoji="🤼" data-lbbg="linear-gradient(135deg,#8e44ad,#6c3483)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#8e44ad,#6c3483);">
-          <div class="g-emoji">🤼</div>
-          <div class="g-label">Kabaddi Competition</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/sports1.jpg" alt="Kabaddi Competition">
         <div class="g-overlay"><span>🔍</span><p>Kabaddi Competition</p></div>
       </div>
 
       <div class="g-item" data-cat="sports" data-title="Prize Distribution — Sports Day" data-lbemoji="🥇" data-lbbg="linear-gradient(135deg,#E8A020,#d4911c)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#E8A020,#d4911c);">
-          <div class="g-emoji">🥇</div>
-          <div class="g-label">Prize Distribution</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/awards.jpg" alt="Prize Distribution — Sports Day">
         <div class="g-overlay"><span>🔍</span><p>Prize Distribution — Sports Day</p></div>
       </div>
 
       <!-- Classroom -->
       <div class="g-item" data-cat="classroom" data-title="Audio-Video Classroom Teaching" data-lbemoji="📽️" data-lbbg="linear-gradient(135deg,#1A3C6E,#2557A7)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#1A3C6E,#2557A7);">
-          <div class="g-emoji">📽️</div>
-          <div class="g-label">Audio-Video Teaching</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/library.jpg" alt="Audio-Video Classroom Teaching">
         <div class="g-overlay"><span>🔍</span><p>Audio-Video Classroom Teaching</p></div>
       </div>
 
       <div class="g-item" data-cat="classroom" data-title="Yoga Session for Students" data-lbemoji="🧘" data-lbbg="linear-gradient(135deg,#16a085,#1abc9c)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#16a085,#1abc9c);">
-          <div class="g-emoji">🧘</div>
-          <div class="g-label">Yoga Session</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/campus1.jpg" alt="Yoga Session for Students">
         <div class="g-overlay"><span>🔍</span><p>Special Yoga Session for Students</p></div>
       </div>
 
       <div class="g-item tall" data-cat="classroom" data-title="Study Hour — Supervised Learning" data-lbemoji="📖" data-lbbg="linear-gradient(135deg,#2c3e50,#3d5a7a)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#2c3e50,#3d5a7a);">
-          <div class="g-emoji">📖</div>
-          <div class="g-label">Supervised Study Hour</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/library.jpg" alt="Study Hour — Supervised Learning">
         <div class="g-overlay"><span>🔍</span><p>Supervised Study Hours</p></div>
       </div>
 
       <!-- Annual Day -->
       <div class="g-item wide" data-cat="annualday" data-title="Annual Day 2025 — Grand Celebration" data-lbemoji="🎉" data-lbbg="linear-gradient(135deg,#c0392b,#8e44ad)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#c0392b,#8e44ad);">
-          <div class="g-emoji">🎉</div>
-          <div class="g-label">Annual Day 2025 — Grand Celebration</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/event1.jpg" alt="Annual Day 2025 — Grand Celebration">
         <div class="g-overlay"><span>🔍</span><p>Annual Day 2025 — Grand Celebration</p></div>
       </div>
 
       <div class="g-item" data-cat="annualday" data-title="Fancy Dress Competition" data-lbemoji="🎭" data-lbbg="linear-gradient(135deg,#e67e22,#d35400)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#e67e22,#d35400);">
-          <div class="g-emoji">🎭</div>
-          <div class="g-label">Fancy Dress Competition</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/cultural.jpg" alt="Fancy Dress Competition">
         <div class="g-overlay"><span>🔍</span><p>Annual Day — Fancy Dress Competition</p></div>
       </div>
 
       <div class="g-item" data-cat="annualday" data-title="Guest of Honour Speech" data-lbemoji="🎤" data-lbbg="linear-gradient(135deg,#1A3C6E,#c0392b)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#1A3C6E,#c0392b);">
-          <div class="g-emoji">🎤</div>
-          <div class="g-label">Guest of Honour</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/event1.jpg" alt="Guest of Honour Speech">
         <div class="g-overlay"><span>🔍</span><p>Annual Day — Guest of Honour</p></div>
       </div>
 
       <!-- Campus -->
       <div class="g-item" data-cat="campus" data-title="School Building — Front View" data-lbemoji="🏫" data-lbbg="linear-gradient(135deg,#1A3C6E,#2557A7)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#1A3C6E,#2557A7);">
-          <div class="g-emoji">🏫</div>
-          <div class="g-label">School Building</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/campus1.jpg" alt="School Building — Front View">
         <div class="g-overlay"><span>🔍</span><p>School Building — Front View</p></div>
       </div>
 
       <div class="g-item" data-cat="campus" data-title="School Bus — Village Transport" data-lbemoji="🚌" data-lbbg="linear-gradient(135deg,#E8A020,#f39c12)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#E8A020,#f39c12);">
-          <div class="g-emoji">🚌</div>
-          <div class="g-label">School Bus</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/campus1.jpg" alt="School Bus — Village Transport">
         <div class="g-overlay"><span>🔍</span><p>School Bus — Village Transport</p></div>
       </div>
 
       <div class="g-item" data-cat="campus" data-title="School Grounds & Playground" data-lbemoji="🏟️" data-lbbg="linear-gradient(135deg,#27ae60,#1abc9c)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#27ae60,#1abc9c);">
-          <div class="g-emoji">🏟️</div>
-          <div class="g-label">Playground</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/campus1.jpg" alt="School Grounds & Playground">
         <div class="g-overlay"><span>🔍</span><p>School Grounds & Playground</p></div>
       </div>
 
       <!-- Labs -->
       <div class="g-item" data-cat="labs" data-title="Science Lab — Experiments" data-lbemoji="🔬" data-lbbg="linear-gradient(135deg,#1A3C6E,#16a085)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#1A3C6E,#16a085);">
-          <div class="g-emoji">🔬</div>
-          <div class="g-label">Science Lab</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/lab1.jpg" alt="Science Lab — Experiments">
         <div class="g-overlay"><span>🔍</span><p>Science Lab — Experiments</p></div>
       </div>
 
       <div class="g-item" data-cat="labs" data-title="Computer Lab Session" data-lbemoji="💻" data-lbbg="linear-gradient(135deg,#2c3e50,#2557A7)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#2c3e50,#2557A7);">
-          <div class="g-emoji">💻</div>
-          <div class="g-label">Computer Lab</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/robotics.jpg" alt="Computer Lab Session">
         <div class="g-overlay"><span>🔍</span><p>Computer Lab — Students Learning</p></div>
       </div>
 
       <!-- Achievements -->
       <div class="g-item wide" data-cat="achievements" data-title="Board Toppers — Felicitation 2025" data-lbemoji="🏆" data-lbbg="linear-gradient(135deg,#E8A020,#c0392b)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#E8A020,#c0392b);">
-          <div class="g-emoji">🏆</div>
-          <div class="g-label">Board Toppers Felicitation 2025</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/awards.jpg" alt="Board Toppers — Felicitation 2025">
         <div class="g-overlay"><span>🔍</span><p>Board Toppers — Felicitation Ceremony 2025</p></div>
       </div>
 
       <div class="g-item" data-cat="achievements" data-title="Olympiad Winners — Certificate Distribution" data-lbemoji="🥈" data-lbbg="linear-gradient(135deg,#7f8c8d,#95a5a6)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#7f8c8d,#95a5a6);">
-          <div class="g-emoji">🥈</div>
-          <div class="g-label">Olympiad Winners</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/awards.jpg" alt="Olympiad Winners — Certificate Distribution">
         <div class="g-overlay"><span>🔍</span><p>Olympiad Winners — Certificate Distribution</p></div>
       </div>
 
       <div class="g-item" data-cat="achievements" data-title="Independence Day Celebration" data-lbemoji="🇮🇳" data-lbbg="linear-gradient(135deg,#e67e22,#27ae60)">
-        <div class="g-placeholder" style="background:linear-gradient(135deg,#e67e22,#27ae60);">
-          <div class="g-emoji">🇮🇳</div>
-          <div class="g-label">Independence Day</div>
-        </div>
+        <img class="g-thumb" src="assets/images/gallery/campus1.jpg" alt="Independence Day Celebration">
         <div class="g-overlay"><span>🔍</span><p>Independence Day Celebration</p></div>
       </div>
 
@@ -626,10 +565,19 @@
             <div class="logo-icon footer-logo">
         <img src="assets/icons/logo.jpg" alt="Wisdom High School Logo">
     </div>
-            <div class="logo-text">
-              <div class="school-name">Wisdom High School</div>
-              <div class="school-location">Brahmanakotkur, Nandyal Dist.</div>
-            </div>
+             <div class="logo-text">
+    <div class="school-name"><b>WISDOM EM HIGH SCHOOL</b></div>
+
+    <div class="school-highlight" style="font-size:0.62rem;letter-spacing:0.04em;color:#ffff;font-weight:600;">
+        AI Integrated | IIT Foundation | Future Skills Campus
+    </div>
+
+    <div class="school-location" style="font-size: 0.62rem;letter-spacing:0.04em;color:#ffff;font-weight:600;;">
+        Brahmanakotkur (V),Nandikotkur(M),Nandyal Dist.
+    </div>
+
+    
+</div>
           </a>
           <p>Recognised by Govt. of AP | Baby Class to 10th Class | Admissions Open 2026–27</p>
           <div class="footer-social">
